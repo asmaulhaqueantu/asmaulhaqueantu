@@ -17,6 +17,7 @@ Forecasting & Customer Analytics	Statsmodels, time-series forecasting, rolling b
 Deep Learning	TensorFlow, Keras, CNN fundamentals
 Development Tools	Jupyter Notebook, Google Colab, VS Code, Git, GitHub
 Featured Projects
+
 1. E-Commerce Sales Intelligence
 An end-to-end analytics and business intelligence case study combining Python, sales forecasting, customer segmentation, marketing analytics, and Power BI.
 - Analyzed 8,019 synthetic order records, including 4,660 delivered orders and 2,344 distinct delivered customers.
@@ -25,14 +26,15 @@ An end-to-end analytics and business intelligence case study combining Python, s
 - Built a five-page Power BI report covering sales, forecasting, marketing, customer segmentation, and model performance.
 - Documented data provenance, attribution limitations, and reproducible analysis with automated testing.
 Technologies: Python, Pandas, NumPy, Statsmodels, Power BI, DAX, GitHub Actions
-
 The order dataset is synthetic. Marketing ratios are illustrative, not verified commercial outcomes.
+
 2. Customer Churn Prediction & Explainable Machine Learning
 A classification project exploring churn patterns in the Telco Customer Churn dataset.
 - Analyzed 7,043 customer records and compared Logistic Regression, Random Forest, and Extra Trees.
 - Achieved a test ROC-AUC of approximately 0.842 with Logistic Regression.
 - Applied SHAP to explain model predictions and explored decision thresholds for churn detection.
 Technologies: Python, Pandas, scikit-learn, SHAP, Matplotlib, Seaborn
+
 3. Plant Disease Detection using CNN
 A computer vision project exploring image classification across 38 plant disease and healthy-leaf classes.
 - Trained a convolutional neural network using TensorFlow and Keras.

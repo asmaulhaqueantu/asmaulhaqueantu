@@ -1,106 +1,51 @@
- 👋 Hi, I'm Asmaul Haque Antu
+Hi, I'm Asmaul Haque Antu
+Data Analyst | Business Intelligence | Python | SQL | Machine Learning
 
-🎓 *CIS Student at Daffodil International University*
+B.Sc. in Computing and Information Systems (CIS) — Daffodil International University, Bangladesh
 
-📊 *Aspiring Data Analyst* | 🤖 *Machine Learning Enthusiast* | 🐍 *Python Developer*
+I am a Computing and Information Systems graduate with hands-on experience in data analysis, statistical modeling, business intelligence, and e-commerce operations. I enjoy turning raw data into clear visualizations, reproducible analyses, and practical business recommendations.
 
+I am currently seeking Junior Data Analyst and entry-level Business Intelligence opportunities.
+Technical Skills
+Area	Technologies and skills
+Data Analysis	Python, Pandas, NumPy, Microsoft Excel, EDA, data cleaning, data wrangling
+Databases	SQL, SQL Server, relational databases, joins, aggregations
+Business Intelligence	Power BI, DAX, KPI reporting, interactive dashboards
+Data Visualization	Matplotlib, Seaborn, Power BI
+Machine Learning	scikit-learn, regression, classification, model evaluation, SHAP explainability
+Forecasting & Customer Analytics	Statsmodels, time-series forecasting, rolling backtesting, RFM segmentation
+Deep Learning	TensorFlow, Keras, CNN fundamentals
+Development Tools	Jupyter Notebook, Google Colab, VS Code, Git, GitHub
+Featured Projects
+1. E-Commerce Sales Intelligence
+An end-to-end analytics and business intelligence case study combining Python, sales forecasting, customer segmentation, marketing analytics, and Power BI.
+- Analyzed 8,019 synthetic order records, including 4,660 delivered orders and 2,344 distinct delivered customers.
+- Evaluated monthly sales forecasting models using MAE, RMSE, and WAPE with chronological backtesting.
+- Applied RFM analysis to identify customer segments and support retention strategies.
+- Built a five-page Power BI report covering sales, forecasting, marketing, customer segmentation, and model performance.
+- Documented data provenance, attribution limitations, and reproducible analysis with automated testing.
+Technologies: Python, Pandas, NumPy, Statsmodels, Power BI, DAX, GitHub Actions
 
-👨‍💻 About Me
+The order dataset is synthetic. Marketing ratios are illustrative, not verified commercial outcomes.
+2. Customer Churn Prediction & Explainable Machine Learning
+A classification project exploring churn patterns in the Telco Customer Churn dataset.
+- Analyzed 7,043 customer records and compared Logistic Regression, Random Forest, and Extra Trees.
+- Achieved a test ROC-AUC of approximately 0.842 with Logistic Regression.
+- Applied SHAP to explain model predictions and explored decision thresholds for churn detection.
+Technologies: Python, Pandas, scikit-learn, SHAP, Matplotlib, Seaborn
+3. Plant Disease Detection using CNN
+A computer vision project exploring image classification across 38 plant disease and healthy-leaf classes.
+- Trained a convolutional neural network using TensorFlow and Keras.
+- Evaluated performance on a validation dataset and implemented top-k predictions.
+- Explored limitations of model generalization to real-world leaf images.
+Technologies: Python, TensorFlow, Keras, CNN
 
-I am a fourth-year student in the *Department of Computing and Information System (CIS)* at *Daffodil International University*.
-
-I am developing my skills in *Python, Data Analysis, Data Visualization, Data Preprocessing, and Machine Learning* through hands-on practice using Jupyter Notebook.
-
-I enjoy working with datasets, exploring patterns, visualizing data, and building machine learning models.
-
-
-🎯 *Career Goal:* Data Analyst → Machine Learning Engineer
-
-
-## 🛠️ Skills & Technologies
-
-🐍 Programming
-- Python
-- Loops, Lists, Tuples, Sets & Dictionaries
-- Object-Oriented Programming
-- Classes, Objects & Methods
-
- 📊 Data Analysis
-- NumPy
-- Pandas
-- DataFrames
-- CSV Data
-- Data Wrangling
-- Data Cleaning
-- GroupBy
-- Handling Missing Data
-
-📈 Data Visualization
-- Matplotlib
-- Seaborn
-- Distribution Plots
-- Categorical Plots
-- Matrix Plots
-- imshow()
-- matshow()
-
- ⚙️ Data Preprocessing
-- Train-Test Split
-- Feature Scaling
-- One-Hot Encoding
-- Outlier Detection
-- Z-Score
-- Statistical Data Analysis
-
- 🤖 Machine Learning
-- Linear Regression
-- Logistic Regression
-- K-Nearest Neighbors (KNN)
-- Digit Recognition
-- Model Training & Prediction
-
- 💻 Tools
-- Jupyter Notebook
-- Git & GitHub
-- VS Code
-
- 📚 Current Learning
-
-- Data Analysis
-- Machine Learning
-- Data Preprocessing
-- Exploratory Data Analysis (EDA)
-- Practical Machine Learning Projects
-
-
-## 🚀 Projects & Practice
-
-### 🎓 Student Marks Prediction
-A machine learning project using student-related data to predict marks using regression techniques.
-
-### 🔢 Digit Recognition using KNN
-A machine learning practice project focused on recognizing handwritten digits using the K-Nearest Neighbors algorithm.
-
-### 📈 Binary Logistic Regression
-A practical implementation of binary classification using Logistic Regression.
-
-### 📊 Data Analysis & Visualization
-Hands-on practice with different datasets using Pandas, NumPy, Matplotlib and Seaborn.
-
-### 🧹 Data Preprocessing
-Practical work involving missing data, feature scaling, one-hot encoding, outlier detection and train-test splitting.
-
-
-
- 🎯 Career Goal
-
-My long-term goal is to become a skilled *Data Analyst* and gradually grow into a *Machine Learning Engineer* by continuously building practical projects and improving my problem-solving skills.
-
-
-📫 Connect With Me
-
-- 📧 Email: haque16-611@gmail.com
-- 💼 LinkedIn:https://www.linkedin.com/in/asmaul-haque-antu
-
-
-⭐ Thanks for visiting my profile!
+Explore my GitHub repositories
+Professional Focus
+- Building decision-support dashboards and communicating business insights.
+- Strengthening SQL, Excel, Python, Power BI, and statistical analysis skills.
+- Developing reproducible forecasting and explainable machine learning workflows.
+Connect with Me
+- LinkedIn: Asmaul Haque Antu
+- Email: haque16-611@gmail.com
+Thank you for visiting my profile. I welcome feedback, professional connections, and opportunities to collaborate on data analytics projects.

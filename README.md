@@ -1,53 +1,77 @@
-Hi, I'm Asmaul Haque Antu
-Data Analyst | Business Intelligence | Python | SQL | Machine Learning
+# Hi, I'm Asmaul Haque Antu
+
+**Data Analyst | Business Intelligence | Python | SQL | Machine Learning**
 
 B.Sc. in Computing and Information Systems (CIS) — Daffodil International University, Bangladesh
 
-I am a Computing and Information Systems graduate with hands-on experience in data analysis, statistical modeling, business intelligence, and e-commerce operations. I enjoy turning raw data into clear visualizations, reproducible analyses, and practical business recommendations.
+I am a Computing and Information Systems graduate with hands-on experience in data analysis, statistical modeling, business intelligence, and e-commerce operations. I enjoy transforming raw data into meaningful insights, interactive dashboards, and practical business recommendations.
 
-I am currently seeking Junior Data Analyst and entry-level Business Intelligence opportunities.
-Technical Skills
-Area	Technologies and skills
-Data Analysis	Python, Pandas, NumPy, Microsoft Excel, EDA, data cleaning, data wrangling
-Databases	SQL, SQL Server, relational databases, joins, aggregations
-Business Intelligence	Power BI, DAX, KPI reporting, interactive dashboards
-Data Visualization	Matplotlib, Seaborn, Power BI
-Machine Learning	scikit-learn, regression, classification, model evaluation, SHAP explainability
-Forecasting & Customer Analytics	Statsmodels, time-series forecasting, rolling backtesting, RFM segmentation
-Deep Learning	TensorFlow, Keras, CNN fundamentals
-Development Tools	Jupyter Notebook, Google Colab, VS Code, Git, GitHub
-Featured Projects
+I am currently seeking **Junior Data Analyst** and **entry-level Business Intelligence** opportunities.
 
-1. E-Commerce Sales Intelligence
-An end-to-end analytics and business intelligence case study combining Python, sales forecasting, customer segmentation, marketing analytics, and Power BI.
-- Analyzed 8,019 synthetic order records, including 4,660 delivered orders and 2,344 distinct delivered customers.
-- Evaluated monthly sales forecasting models using MAE, RMSE, and WAPE with chronological backtesting.
-- Applied RFM analysis to identify customer segments and support retention strategies.
-- Built a five-page Power BI report covering sales, forecasting, marketing, customer segmentation, and model performance.
-- Documented data provenance, attribution limitations, and reproducible analysis with automated testing.
-Technologies: Python, Pandas, NumPy, Statsmodels, Power BI, DAX, GitHub Actions
-The order dataset is synthetic. Marketing ratios are illustrative, not verified commercial outcomes.
+## Technical Skills
 
-2. Customer Churn Prediction & Explainable Machine Learning
-A classification project exploring churn patterns in the Telco Customer Churn dataset.
-- Analyzed 7,043 customer records and compared Logistic Regression, Random Forest, and Extra Trees.
-- Achieved a test ROC-AUC of approximately 0.842 with Logistic Regression.
-- Applied SHAP to explain model predictions and explored decision thresholds for churn detection.
-Technologies: Python, Pandas, scikit-learn, SHAP, Matplotlib, Seaborn
+| Area | Technologies and Skills |
+| --- | --- |
+| Data Analysis | Python, Pandas, NumPy, Microsoft Excel, EDA, Data Cleaning |
+| Databases | SQL, SQL Server, Joins, Aggregations |
+| Business Intelligence | Power BI, DAX, KPI Reporting, Interactive Dashboards |
+| Data Visualization | Matplotlib, Seaborn, Power BI |
+| Machine Learning | Scikit-learn, Regression, Classification, KNN, SHAP |
+| Forecasting | Statsmodels, Time-Series Analysis, Backtesting |
+| Customer Analytics | RFM Analysis, Customer Segmentation |
+| Development Tools | Jupyter Notebook, Google Colab, VS Code, Git, GitHub |
 
-3. Plant Disease Detection using CNN
-A computer vision project exploring image classification across 38 plant disease and healthy-leaf classes.
-- Trained a convolutional neural network using TensorFlow and Keras.
-- Evaluated performance on a validation dataset and implemented top-k predictions.
-- Explored limitations of model generalization to real-world leaf images.
-Technologies: Python, TensorFlow, Keras, CNN
+## Featured Projects
 
-Explore my GitHub repositories
-Professional Focus
-- Building decision-support dashboards and communicating business insights.
-- Strengthening SQL, Excel, Python, Power BI, and statistical analysis skills.
-- Developing reproducible forecasting and explainable machine learning workflows.
-Connect with Me
-- LinkedIn: Asmaul Haque Antu
-- Email: haque16-611@gmail.com
-Thank you for visiting my profile. I welcome feedback, professional connections, and opportunities to collaborate on data analytics projects.
+### 1. [E-Commerce Sales Intelligence](https://github.com/asmaulhaqueantu/E-Commerce-Sales-Intelligence)
+
+An end-to-end Data Analytics and Business Intelligence project.
+
+- Analyzed 8,019 synthetic order records.
+- Identified 2,344 distinct delivered customers.
+- Evaluated sales forecasting models using MAE, RMSE, and WAPE.
+- Applied RFM-based customer segmentation.
+- Developed a five-page Power BI dashboard.
+- Documented data limitations and automated testing.
+
+**Technologies:** Python, Pandas, NumPy, Statsmodels, Power BI, DAX, GitHub Actions.
+
+*Sales data is synthetic. Marketing ratios are illustrative rather than verified commercial outcomes.*
+
+### 2. Customer Churn Prediction & Explainable ML
+
+A machine learning project focused on customer churn prediction and model interpretability.
+
+- Analyzed 7,043 customer records.
+- Compared Logistic Regression, Random Forest, and Extra Trees.
+- Achieved a test ROC-AUC of approximately 0.842 using Logistic Regression.
+- Applied SHAP for model explainability.
+
+**Technologies:** Python, Pandas, Scikit-learn, SHAP, Matplotlib, Seaborn.
+
+### 3. [Handwritten Digit Recognition using KNN](https://github.com/asmaulhaqueantu/Digit-Recognition-KNN)
+
+A supervised machine learning project for handwritten digit classification.
+
+- Implemented the K-Nearest Neighbors algorithm.
+- Developed model training and prediction scripts.
+- Organized notebooks, models, and results in GitHub.
+
+**Technologies:** Python, KNN, Jupyter Notebook.
+
+[Explore My GitHub Repositories](https://github.com/asmaulhaqueantu?tab=repositories)
+
+## Professional Focus
+
+- Data Analysis and Business Intelligence
+- SQL, Excel, Python, and Power BI
+- Predictive Analytics and Sales Forecasting
+- Explainable Machine Learning
+- Data-Driven Decision Making
+
+## Connect With Me
+
+- **LinkedIn:** [Asmaul Haque Antu](https://www.linkedin.com/in/asmaul-haque-antu)
+- **Email:** haque16-611@diu.edu.bd
+
+Thank you for visiting my profile. I welcome feedback, professional connections, and opportunities to collaborate.

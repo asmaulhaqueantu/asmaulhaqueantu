@@ -100,7 +100,7 @@ My long-term goal is to become a skilled *Data Analyst* and gradually grow into 
 📫 Connect With Me
 
 - 📧 Email: haque16-611@gmail.com
-- 💼 LinkedIn: Coming soon
+- 💼 LinkedIn:https://www.linkedin.com/in/asmaul-haque-antu
 
 
 ⭐ Thanks for visiting my profile!

@@ -38,7 +38,7 @@ An end-to-end Data Analytics and Business Intelligence project.
 
 *Sales data is synthetic. Marketing ratios are illustrative rather than verified commercial outcomes.*
 
-### 2. Customer Churn Prediction & Explainable ML
+### 2. [Customer Churn Prediction & Explainable ML](https://github.com/asmaulhaqueantu/customer-churn-prediction-explainable-ai)
 
 A machine learning project focused on customer churn prediction and model interpretability.
 
